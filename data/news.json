@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30 19:30:50",
-  "generated_rfc2822": "Mon, 30 Nov 2026 19:30:50 +0800",
+  "generated_at": "2026-12-02 03:11:08",
+  "generated_rfc2822": "Wed, 02 Dec 2026 03:11:08 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-11-30",
-      "home_url": "https://www.geekpark.net/news/374687"
+      "last_accessible": "2026-12-01",
+      "home_url": "https://www.geekpark.net/news/374751"
     },
     {
       "id": "xiaohu",
@@ -53,6 +53,106 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
+      "summary": "AI 视频可以是一件很轻的事。",
+      "url": "https://www.geekpark.net/news/374751",
+      "published_at": "2026-12-01 20:01:09",
+      "tags": [
+        "AI 视频创作工具",
+        "无限画布",
+        "内容生产"
+      ],
+      "priority": 94,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
+      "summary": "只有一个输入框的网页，开启了人类历史上最快的一次技术加速。",
+      "url": "https://www.geekpark.net/news/374731",
+      "published_at": "2026-12-01 13:58:59",
+      "tags": [
+        "Baller Alert",
+        "技术革新"
+      ],
+      "priority": 92,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "腾讯想对豆包，再来一次「偷袭珍珠港」",
+      "summary": "搜索的价值并没有消失，只是在被重新分配。",
+      "url": "https://www.geekpark.net/news/374702",
+      "published_at": "2026-11-30 22:14:42",
+      "tags": [
+        "元宝搜索",
+        "腾讯",
+        "豆包"
+      ],
+      "priority": 80,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "GLM-5.4 实测：Loop 给大模型带来了什么",
+      "summary": "首次在 750B 级基座落地 Loop Transformer 架构。",
+      "url": "https://www.geekpark.net/news/374703",
+      "published_at": "2026-11-30 22:10:44",
+      "tags": [
+        "智谱",
+        "大模型",
+        "loop"
+      ],
+      "priority": 88,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
+      "summary": "这下真的有助理了？",
+      "url": "https://www.geekpark.net/news/374701",
+      "published_at": "2026-11-30 22:05:53",
+      "tags": [
+        "豆包",
+        "小豆",
+        "字节跳动"
+      ],
+      "priority": 88,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "全世界的密码学专家，被 AI 吓「应激」了",
+      "summary": "防了 30 年量子计算，却被 AI「偷家」了。",
+      "url": "https://www.geekpark.net/news/374698",
+      "published_at": "2026-11-30 20:52:45",
+      "tags": [
+        "AI安全",
+        "量子计算"
+      ],
+      "priority": 88,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "一家百年美妆公司的科技长期主义",
       "summary": "当科学和前沿技术走进美妆，美可以变成什么样。",
       "url": "https://www.geekpark.net/news/374687",
@@ -60,7 +160,7 @@
       "tags": [
         "欧莱雅"
       ],
-      "priority": 87,
+      "priority": 79,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -76,7 +176,7 @@
         "B 站",
         "长视频"
       ],
-      "priority": 77,
+      "priority": 69,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -91,7 +191,7 @@
       "tags": [
         "AI助理"
       ],
-      "priority": 71,
+      "priority": 63,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -108,108 +208,7 @@
         "大模型",
         "开源模型"
       ],
-      "priority": 71,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "黄仁勋，离开英伟达的 11 天",
-      "summary": "这次，老黄没穿皮夹克。",
-      "url": "https://www.geekpark.net/news/374431",
-      "published_at": "2026-11-24 17:58:05",
-      "tags": [
-        "黄仁勋",
-        "英伟达"
-      ],
-      "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "华为星芒O1 Pro，如何把手机 AI 再往前努一小步",
-      "summary": "前进，不激进。",
-      "url": "https://www.geekpark.net/news/374417",
-      "published_at": "2026-11-24 15:47:16",
-      "tags": [
-        "华为",
-        "手机AI",
-        "星芒O1 Pro",
-        "AI"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "二级回收，将成为争夺下一代太空经济入场券的「新风向标」",
-      "summary": "二级回收的技术底座是载人飞船，而非火箭一级；这一赛道技术壁垒高、主线玩家稀缺，穿越者等少数团队已提前起跑，资本市场的关注度也在升温。",
-      "url": "https://www.geekpark.net/news/374355",
-      "published_at": "2026-11-23 15:49:06",
-      "tags": [
-        "二级回收赛道",
-        "载人飞船"
-      ],
-      "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "重控制、轻渲染，达瓦科技的 AI 视频工业路线",
-      "summary": "把 AI 视频真正带进工业生产。",
-      "url": "https://www.geekpark.net/news/374303",
-      "published_at": "2026-11-22 10:03:57",
-      "tags": [
-        "达瓦科技",
-        "AI视频",
-        "世界模型"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "资本开支猛增 226%，AI 吞噬百亿利润：腾讯的 AI 故事，进入更重的阶段",
-      "summary": "营收涨 8%，现金流 −691 亿。",
-      "url": "https://www.geekpark.net/news/374302",
-      "published_at": "2026-11-22 09:58:48",
-      "tags": [
-        "腾讯",
-        "财报",
-        "小微"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "关于混元 4 模型、算力、刷榜与 RSI，姚顺雨回应一切",
-      "summary": "下一代混元将大幅度扩参。",
-      "url": "https://www.geekpark.net/news/374301",
-      "published_at": "2026-11-22 09:56:28",
-      "tags": [
-        "腾讯",
-        "混元大模型",
-        "姚順雨"
-      ],
-      "priority": 60,
+      "priority": 63,
       "ai_relevance": "strong",
       "backfill": false
     },
