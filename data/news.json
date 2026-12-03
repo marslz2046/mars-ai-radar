@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02 03:11:08",
-  "generated_rfc2822": "Wed, 02 Dec 2026 03:11:08 +0800",
+  "generated_at": "2026-12-03 08:22:58",
+  "generated_rfc2822": "Thu, 03 Dec 2026 08:22:58 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-01",
-      "home_url": "https://www.geekpark.net/news/374751"
+      "last_accessible": "2026-12-02",
+      "home_url": "https://www.geekpark.net/news/374815"
     },
     {
       "id": "xiaohu",
@@ -53,6 +53,23 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
+      "summary": "破亿之后的新变化。",
+      "url": "https://www.geekpark.net/news/374815",
+      "published_at": "2026-12-02 21:17:19",
+      "tags": [
+        "鸿蒙生态",
+        "开发工具",
+        "生态共建"
+      ],
+      "priority": 85,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
       "summary": "AI 视频可以是一件很轻的事。",
       "url": "https://www.geekpark.net/news/374751",
@@ -62,7 +79,7 @@
         "无限画布",
         "内容生产"
       ],
-      "priority": 94,
+      "priority": 86,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -78,7 +95,7 @@
         "Baller Alert",
         "技术革新"
       ],
-      "priority": 92,
+      "priority": 85,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -95,7 +112,7 @@
         "腾讯",
         "豆包"
       ],
-      "priority": 80,
+      "priority": 73,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -112,7 +129,7 @@
         "大模型",
         "loop"
       ],
-      "priority": 88,
+      "priority": 81,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -129,7 +146,7 @@
         "小豆",
         "字节跳动"
       ],
-      "priority": 88,
+      "priority": 81,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -145,7 +162,7 @@
         "AI安全",
         "量子计算"
       ],
-      "priority": 88,
+      "priority": 81,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -160,7 +177,7 @@
       "tags": [
         "欧莱雅"
       ],
-      "priority": 79,
+      "priority": 72,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -176,7 +193,7 @@
         "B 站",
         "长视频"
       ],
-      "priority": 69,
+      "priority": 62,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -191,24 +208,7 @@
       "tags": [
         "AI助理"
       ],
-      "priority": 63,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "成本低九成、开源权重：MAGI-2 带动视频模型进入大掀桌时代",
-      "summary": "AI 视频制作成本的斩杀线，被开源模型刷新了。",
-      "url": "https://www.geekpark.net/news/374532",
-      "published_at": "2026-11-26 16:38:54",
-      "tags": [
-        "MAGI-2",
-        "大模型",
-        "开源模型"
-      ],
-      "priority": 63,
+      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
