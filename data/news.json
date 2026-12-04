@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03 08:22:58",
-  "generated_rfc2822": "Thu, 03 Dec 2026 08:22:58 +0800",
+  "generated_at": "2026-12-04 11:07:33",
+  "generated_rfc2822": "Fri, 04 Dec 2026 11:07:33 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-02",
-      "home_url": "https://www.geekpark.net/news/374815"
+      "last_accessible": "2026-12-03",
+      "home_url": "https://www.geekpark.net/news/374844"
     },
     {
       "id": "xiaohu",
@@ -25,9 +25,9 @@
       "name": "WaytoAGI",
       "mode": "知识库精选页",
       "cadence": "公开页面",
-      "status": "ok",
-      "last_accessible": "2026-10-21",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261021"
+      "status": "warn",
+      "last_accessible": null,
+      "home_url": null
     },
     {
       "id": "huangshu",
@@ -53,6 +53,23 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
+      "summary": "订阅工具=AI 转型，是 AI coding 最大的谎言。",
+      "url": "https://www.geekpark.net/news/374844",
+      "published_at": "2026-12-03 14:08:50",
+      "tags": [
+        "阿里云",
+        "AI Coding",
+        "中国企业 AI 落地"
+      ],
+      "priority": 90,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
       "summary": "破亿之后的新变化。",
       "url": "https://www.geekpark.net/news/374815",
@@ -62,7 +79,7 @@
         "开发工具",
         "生态共建"
       ],
-      "priority": 85,
+      "priority": 78,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -79,7 +96,7 @@
         "无限画布",
         "内容生产"
       ],
-      "priority": 86,
+      "priority": 80,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -95,7 +112,7 @@
         "Baller Alert",
         "技术革新"
       ],
-      "priority": 85,
+      "priority": 78,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -112,7 +129,7 @@
         "腾讯",
         "豆包"
       ],
-      "priority": 73,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -129,7 +146,7 @@
         "大模型",
         "loop"
       ],
-      "priority": 81,
+      "priority": 74,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -146,7 +163,7 @@
         "小豆",
         "字节跳动"
       ],
-      "priority": 81,
+      "priority": 74,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -162,7 +179,7 @@
         "AI安全",
         "量子计算"
       ],
-      "priority": 81,
+      "priority": 74,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -177,7 +194,7 @@
       "tags": [
         "欧莱雅"
       ],
-      "priority": 72,
+      "priority": 65,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -193,232 +210,7 @@
         "B 站",
         "长视频"
       ],
-      "priority": 62,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI",
-      "summary": "麻烦交给 AI，生活还给用户。",
-      "url": "https://www.geekpark.net/news/374536",
-      "published_at": "2026-11-26 17:04:47",
-      "tags": [
-        "AI助理"
-      ],
       "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月21日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261021",
-      "published_at": "2026-10-21 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月20日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261020",
-      "published_at": "2026-10-20 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月19日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261019",
-      "published_at": "2026-10-19 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月18日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261018",
-      "published_at": "2026-10-18 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月17日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261017",
-      "published_at": "2026-10-17 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月16日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261016",
-      "published_at": "2026-10-16 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月15日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261015",
-      "published_at": "2026-10-15 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月14日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261014",
-      "published_at": "2026-10-14 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月13日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261013",
-      "published_at": "2026-10-13 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月11日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261011",
-      "published_at": "2026-10-11 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月10日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261010",
-      "published_at": "2026-10-10 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月9日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261009",
-      "published_at": "2026-10-09 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月8日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261008",
-      "published_at": "2026-10-08 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年10月7日",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261007",
-      "published_at": "2026-10-07 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
