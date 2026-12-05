@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 11:07:33",
-  "generated_rfc2822": "Fri, 04 Dec 2026 11:07:33 +0800",
+  "generated_at": "2026-12-05 18:38:48",
+  "generated_rfc2822": "Sat, 05 Dec 2026 18:38:48 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-03",
-      "home_url": "https://www.geekpark.net/news/374844"
+      "last_accessible": "2026-12-05",
+      "home_url": "https://www.geekpark.net/news/374937"
     },
     {
       "id": "xiaohu",
@@ -53,6 +53,38 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "summary": "围绕 Agent 重构一切。",
+      "url": "https://www.geekpark.net/news/374937",
+      "published_at": "2026-12-05 16:44:58",
+      "tags": [
+        "亚马逊",
+        "Agent"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "豆包工作 AI 同事发布：Agent 进企业，换了一种方式",
+      "summary": "Context 在哪里，AI 就应该在哪里。",
+      "url": "https://www.geekpark.net/news/374935",
+      "published_at": "2026-12-05 16:38:28",
+      "tags": [
+        "豆包工作",
+        "AI同事"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
       "summary": "订阅工具=AI 转型，是 AI coding 最大的谎言。",
       "url": "https://www.geekpark.net/news/374844",
@@ -62,7 +94,7 @@
         "AI Coding",
         "中国企业 AI 落地"
       ],
-      "priority": 90,
+      "priority": 82,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -79,7 +111,7 @@
         "开发工具",
         "生态共建"
       ],
-      "priority": 78,
+      "priority": 70,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -96,7 +128,7 @@
         "无限画布",
         "内容生产"
       ],
-      "priority": 80,
+      "priority": 72,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -112,7 +144,7 @@
         "Baller Alert",
         "技术革新"
       ],
-      "priority": 78,
+      "priority": 70,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -129,7 +161,7 @@
         "腾讯",
         "豆包"
       ],
-      "priority": 66,
+      "priority": 58,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -146,7 +178,7 @@
         "大模型",
         "loop"
       ],
-      "priority": 74,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -163,7 +195,7 @@
         "小豆",
         "字节跳动"
       ],
-      "priority": 74,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -179,38 +211,7 @@
         "AI安全",
         "量子计算"
       ],
-      "priority": 74,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "一家百年美妆公司的科技长期主义",
-      "summary": "当科学和前沿技术走进美妆，美可以变成什么样。",
-      "url": "https://www.geekpark.net/news/374687",
-      "published_at": "2026-11-30 16:35:00",
-      "tags": [
-        "欧莱雅"
-      ],
-      "priority": 65,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "B 站十几年的家底，在 AI 时代「升值」",
-      "summary": "B 站近 4 亿的月活用户，积累了十余年 UGC 生态，在 AI 时代要「升值」了。",
-      "url": "https://www.geekpark.net/news/374593",
-      "published_at": "2026-11-27 16:29:54",
-      "tags": [
-        "B 站",
-        "长视频"
-      ],
-      "priority": 60,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
