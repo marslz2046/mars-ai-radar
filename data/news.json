@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07 19:29:28",
-  "generated_rfc2822": "Mon, 07 Dec 2026 19:29:28 +0800",
+  "generated_at": "2026-12-08 21:09:22",
+  "generated_rfc2822": "Tue, 08 Dec 2026 21:09:22 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-05",
-      "home_url": "https://www.geekpark.net/news/374937"
+      "last_accessible": "2026-12-08",
+      "home_url": "https://www.geekpark.net/news/375030"
     },
     {
       "id": "xiaohu",
@@ -25,9 +25,9 @@
       "name": "WaytoAGI",
       "mode": "知识库精选页",
       "cadence": "公开页面",
-      "status": "warn",
-      "last_accessible": null,
-      "home_url": null
+      "status": "ok",
+      "last_accessible": "2026-12-07",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261207"
     },
     {
       "id": "huangshu",
@@ -53,6 +53,70 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "2.7T 参数，不被高性能 HBM 卡脖子，MiniMax M4 刷新开源模型新纪录了",
+      "summary": "设计 UI、Code to video、动画制作，效果达到 SOTA。",
+      "url": "https://www.geekpark.net/news/375030",
+      "published_at": "2026-12-08 01:43:52",
+      "tags": [
+        "MiniMax M4",
+        "AI 视频大模型",
+        "开源模型"
+      ],
+      "priority": 91,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "国产大模型，出了一口恶气",
+      "summary": "不要低估中国团队的能力和决心。",
+      "url": "https://www.geekpark.net/news/375027",
+      "published_at": "2026-12-07 22:19:00",
+      "tags": [
+        "国产大模型",
+        "AI 算力",
+        "英伟达"
+      ],
+      "priority": 90,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月7日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261207",
+      "published_at": "2026-12-07 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 77,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月6日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261206",
+      "published_at": "2026-12-06 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 71,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
       "summary": "围绕 Agent 重构一切。",
       "url": "https://www.geekpark.net/news/374937",
@@ -61,7 +125,7 @@
         "亚马逊",
         "Agent"
       ],
-      "priority": 83,
+      "priority": 76,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -77,7 +141,37 @@
         "豆包工作",
         "AI同事"
       ],
-      "priority": 83,
+      "priority": 76,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月5日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261205",
+      "published_at": "2026-12-05 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 65,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月4日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261204",
+      "published_at": "2026-12-04 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 59,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -94,7 +188,22 @@
         "AI Coding",
         "中国企业 AI 落地"
       ],
-      "priority": 70,
+      "priority": 64,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月3日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261203",
+      "published_at": "2026-12-03 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 53,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -111,7 +220,22 @@
         "开发工具",
         "生态共建"
       ],
-      "priority": 58,
+      "priority": 52,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月2日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261202",
+      "published_at": "2026-12-02 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -145,6 +269,21 @@
         "技术革新"
       ],
       "priority": 60,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月1日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261201",
+      "published_at": "2026-12-01 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -183,35 +322,92 @@
       "backfill": false
     },
     {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "体验「小豆」一周：国内最好的 PA，依然不够「好用」｜AI 上新",
-      "summary": "这下真的有助理了？",
-      "url": "https://www.geekpark.net/news/374701",
-      "published_at": "2026-11-30 22:05:53",
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年11月30日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261130",
+      "published_at": "2026-11-30 10:00:00",
       "tags": [
-        "豆包",
-        "小豆",
-        "字节跳动"
+        "知识库精选"
       ],
-      "priority": 60,
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
     {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "全世界的密码学专家，被 AI 吓「应激」了",
-      "summary": "防了 30 年量子计算，却被 AI「偷家」了。",
-      "url": "https://www.geekpark.net/news/374698",
-      "published_at": "2026-11-30 20:52:45",
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年11月29日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261129",
+      "published_at": "2026-11-29 10:00:00",
       "tags": [
-        "AI安全",
-        "量子计算"
+        "知识库精选"
       ],
-      "priority": 60,
+      "priority": 50,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年11月28日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261128",
+      "published_at": "2026-11-28 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年11月27日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261127",
+      "published_at": "2026-11-27 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年11月26日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261126",
+      "published_at": "2026-11-26 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年11月25日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261125",
+      "published_at": "2026-11-25 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
