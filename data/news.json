@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09 22:46:35",
-  "generated_rfc2822": "Wed, 09 Dec 2026 22:46:35 +0800",
+  "generated_at": "2026-12-11 00:47:46",
+  "generated_rfc2822": "Fri, 11 Dec 2026 00:47:46 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-09",
-      "home_url": "https://www.geekpark.net/news/375150"
+      "last_accessible": "2026-12-10",
+      "home_url": "https://www.geekpark.net/news/375235"
     },
     {
       "id": "xiaohu",
@@ -26,8 +26,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-08",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261208"
+      "last_accessible": "2026-12-09",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261209"
     },
     {
       "id": "huangshu",
@@ -53,6 +53,73 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "字节、阿里、Sand.ai，AI 视频打响新一轮商业化战争",
+      "summary": "AI 视频走向规模化生产，模型厂商的竞争规则也在发生变化。",
+      "url": "https://www.geekpark.net/news/375235",
+      "published_at": "2026-12-10 21:03:03",
+      "tags": [
+        "字节",
+        "阿里",
+        "Sand ai"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "70 亿美元估值，一年半翻 10 倍，这家公司要做给 Agent 做「谷歌」",
+      "summary": "超越网页，检索世界。",
+      "url": "https://www.geekpark.net/news/375233",
+      "published_at": "2026-12-10 20:18:31",
+      "tags": [
+        "Exa",
+        "SEO 营销"
+      ],
+      "priority": 94,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+      "summary": "收购 DuckDB，AWS 想把这个原本让人在笔记本上就能搞定数据分析的高效工具，变成 Agent 查数据时最好用的引擎。",
+      "url": "https://www.geekpark.net/news/375231",
+      "published_at": "2026-12-10 19:24:24",
+      "tags": [
+        "DuckDB",
+        "AWS",
+        "RE:INVENT 26"
+      ],
+      "priority": 94,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」",
+      "summary": "AI 视频的下一场技术竞争，可能不在视频模型。",
+      "url": "https://www.geekpark.net/news/375204",
+      "published_at": "2026-12-10 15:23:19",
+      "tags": [
+        "TapNow",
+        "创作工具",
+        "AI 创作平台"
+      ],
+      "priority": 93,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "字节告别「APP 工厂」",
       "summary": "字节正用持续的自我拆解，从组织层面完成对 AI 的 all in。",
       "url": "https://www.geekpark.net/news/375150",
@@ -62,7 +129,7 @@
         "飞书",
         "大模型"
       ],
-      "priority": 87,
+      "priority": 81,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -80,7 +147,22 @@
         "创业者",
         "极客公园创新大会2027"
       ],
-      "priority": 93,
+      "priority": 87,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月9日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261209",
+      "published_at": "2026-12-09 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 76,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -95,7 +177,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 76,
+      "priority": 70,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -112,7 +194,7 @@
         "AI 视频大模型",
         "开源模型"
       ],
-      "priority": 84,
+      "priority": 78,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -129,7 +211,7 @@
         "AI 算力",
         "英伟达"
       ],
-      "priority": 83,
+      "priority": 77,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -144,7 +226,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 70,
+      "priority": 64,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -159,7 +241,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 64,
+      "priority": 58,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -175,7 +257,7 @@
         "亚马逊",
         "Agent"
       ],
-      "priority": 70,
+      "priority": 63,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -191,7 +273,7 @@
         "豆包工作",
         "AI同事"
       ],
-      "priority": 70,
+      "priority": 63,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -206,7 +288,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 58,
+      "priority": 52,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -221,24 +303,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "有多少企业，其实根本没学会怎么用好 AI Coding？",
-      "summary": "订阅工具=AI 转型，是 AI coding 最大的谎言。",
-      "url": "https://www.geekpark.net/news/374844",
-      "published_at": "2026-12-03 14:08:50",
-      "tags": [
-        "阿里云",
-        "AI Coding",
-        "中国企业 AI 落地"
-      ],
-      "priority": 60,
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -258,23 +323,6 @@
       "backfill": false
     },
     {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "鸿蒙的「梅特卡夫时刻」：设备破亿，鸿蒙有了更多同行者",
-      "summary": "破亿之后的新变化。",
-      "url": "https://www.geekpark.net/news/374815",
-      "published_at": "2026-12-02 21:17:19",
-      "tags": [
-        "鸿蒙生态",
-        "开发工具",
-        "生态共建"
-      ],
-      "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
@@ -286,39 +334,6 @@
         "知识库精选"
       ],
       "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "在手机上做 AI 视频，LibTV APP 真让我玩爽了",
-      "summary": "AI 视频可以是一件很轻的事。",
-      "url": "https://www.geekpark.net/news/374751",
-      "published_at": "2026-12-01 20:01:09",
-      "tags": [
-        "AI 视频创作工具",
-        "无限画布",
-        "内容生产"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "Chatgpt 发布 4 周年：一次人类历史上最陡峭的技术加速",
-      "summary": "只有一个输入框的网页，开启了人类历史上最快的一次技术加速。",
-      "url": "https://www.geekpark.net/news/374731",
-      "published_at": "2026-12-01 13:58:59",
-      "tags": [
-        "Baller Alert",
-        "技术革新"
-      ],
-      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -375,36 +390,6 @@
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261128",
       "published_at": "2026-11-28 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年11月27日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261127",
-      "published_at": "2026-11-27 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年11月26日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261126",
-      "published_at": "2026-11-26 10:00:00",
       "tags": [
         "知识库精选"
       ],
