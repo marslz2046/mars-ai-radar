@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 00:47:46",
+  "generated_at": "2026-12-12 02:05:33",
   "ok": true,
   "failed_sites": {},
   "source_counts": {
@@ -14,8 +14,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-10",
-      "home_url": "https://www.geekpark.net/news/375235"
+      "last_accessible": "2026-12-11",
+      "home_url": "https://www.geekpark.net/news/375287"
     },
     {
       "id": "xiaohu",
@@ -32,8 +32,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-09",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261209"
+      "last_accessible": "2026-12-10",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261210"
     },
     {
       "id": "huangshu",
