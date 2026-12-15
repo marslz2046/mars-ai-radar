@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15 01:19:46",
+  "generated_at": "2026-12-16 05:36:27",
   "ok": true,
   "failed_sites": {},
   "source_counts": {
     "geekpark": 10,
     "xiaohu": 49,
-    "waytoagi": 3
+    "waytoagi": 12
   },
   "sources": [
     {
@@ -32,8 +32,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-12",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261212"
+      "last_accessible": "2026-12-14",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261214"
     },
     {
       "id": "huangshu",
