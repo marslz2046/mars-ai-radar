@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20 16:03:29",
-  "generated_rfc2822": "Sun, 20 Dec 2026 16:03:29 +0800",
+  "generated_at": "2026-12-21 16:49:49",
+  "generated_rfc2822": "Mon, 21 Dec 2026 16:49:49 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-18",
-      "home_url": "https://www.geekpark.net/news/375652"
+      "last_accessible": "2026-12-21",
+      "home_url": "https://www.geekpark.net/news/375708"
     },
     {
       "id": "xiaohu",
@@ -53,6 +53,57 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "LibTV 首发 Seedance 2.6，视频模型卷到让 AI 流泪",
+      "summary": "最终这个时代关于视频创作的终极命题，或许又会回到它最初的几个问题上。",
+      "url": "https://www.geekpark.net/news/375708",
+      "published_at": "2026-12-21 15:01:46",
+      "tags": [
+        "AI 视频创作",
+        "视频生成模型",
+        "AI 导演"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "安娜档案馆落幕了，它曾是所有大模型的书库",
+      "summary": "安娜档案馆从诞生之初就在准备死亡，只是没想到来得这么快。",
+      "url": "https://www.geekpark.net/news/375713",
+      "published_at": "2026-12-21 14:38:44",
+      "tags": [
+        "安娜档案馆",
+        "知识备份仓库",
+        "数字资源"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "「中杯模型」，成为 AI 竞争焦点",
+      "summary": "旗舰慢下来，中杯接管了流量。",
+      "url": "https://www.geekpark.net/news/375704",
+      "published_at": "2026-12-21 14:05:47",
+      "tags": [
+        "中杯模型",
+        "大模型公司",
+        "国产算力"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "游戏党年货首选，这台 iQOO 小平板能玩 Steam 能揣兜",
       "summary": "让人爱不释手的小平板。",
       "url": "https://www.geekpark.net/news/375652",
@@ -62,7 +113,7 @@
         "iQOO Pad Pro 8.8\"",
         "数码爱好者"
       ],
-      "priority": 76,
+      "priority": 70,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -79,7 +130,7 @@
         "影眸 Hyper3D",
         "Production-Ready"
       ],
-      "priority": 83,
+      "priority": 77,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -96,7 +147,7 @@
         "动画生成",
         "视频模型"
       ],
-      "priority": 75,
+      "priority": 69,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -113,7 +164,7 @@
         "AI视频生成",
         "视频大模型"
       ],
-      "priority": 74,
+      "priority": 68,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -128,7 +179,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 72,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -145,7 +196,7 @@
         "AI Coding",
         "TRAE"
       ],
-      "priority": 78,
+      "priority": 72,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -162,24 +213,7 @@
         "模型矩阵",
         "AI 全球化"
       ],
-      "priority": 69,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "太空算力，是泡沫，还是下一个超级共识？",
-      "summary": "太空是有限的物理空间，别人占了，你就没有了。",
-      "url": "https://www.geekpark.net/news/375528",
-      "published_at": "2026-12-17 15:41:25",
-      "tags": [
-        "太空算力",
-        "AI 算力",
-        "太空产业"
-      ],
-      "priority": 69,
+      "priority": 63,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -196,24 +230,7 @@
         "HappyWan",
         "AI 生产工具"
       ],
-      "priority": 77,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "一辆卡车，两周 27 元 Token，AI 在物流行业干了什么？",
-      "summary": "AI 落地的另一种思路，让原本看不见的劳动获得回报。",
-      "url": "https://www.geekpark.net/news/375526",
-      "published_at": "2026-12-17 15:32:29",
-      "tags": [
-        "G7 易流",
-        "AI 落地",
-        "物流行业"
-      ],
-      "priority": 77,
+      "priority": 71,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -228,23 +245,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 66,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "OpenAI 的 Skydive：当速度跨越临界点，交互逻辑就变了",
-      "summary": "键盘鼠标和触控板，正在迅速过时。",
-      "url": "https://www.geekpark.net/news/375486",
-      "published_at": "2026-12-16 16:20:20",
-      "tags": [
-        "OpenAI",
-        "Skydive"
-      ],
-      "priority": 72,
+      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -259,7 +260,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 60,
+      "priority": 54,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -274,7 +275,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 54,
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -376,21 +377,6 @@
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261208",
       "published_at": "2026-12-08 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月7日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261207",
-      "published_at": "2026-12-07 10:00:00",
       "tags": [
         "知识库精选"
       ],
