@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21 16:49:49",
-  "generated_rfc2822": "Mon, 21 Dec 2026 16:49:49 +0800",
+  "generated_at": "2026-12-22 16:50:05",
+  "generated_rfc2822": "Tue, 22 Dec 2026 16:50:05 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-21",
-      "home_url": "https://www.geekpark.net/news/375708"
+      "last_accessible": "2026-12-22",
+      "home_url": "https://www.geekpark.net/news/375768"
     },
     {
       "id": "xiaohu",
@@ -26,8 +26,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-18",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261218"
+      "last_accessible": "2026-12-21",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261221"
     },
     {
       "id": "huangshu",
@@ -53,6 +53,40 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "AI 动画走到新拐点，OiiOii 和可灵想寻找 AI 时代的神笔马良",
+      "summary": "AI 动画创作或许是当下所有人的机会。而一部参赛短片，或许就是一个原创动画 IP 的起点。",
+      "url": "https://www.geekpark.net/news/375768",
+      "published_at": "2026-12-22 14:22:44",
+      "tags": [
+        "AI 动画",
+        "动画制作",
+        "IP 复利"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "实测 HappyWan：稳定，比惊艳更值钱｜AI 上新",
+      "summary": "主场可能不是短剧。",
+      "url": "https://www.geekpark.net/news/375765",
+      "published_at": "2026-12-22 14:12:43",
+      "tags": [
+        "AI 短剧",
+        "长视频生成",
+        "HappyWan"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "LibTV 首发 Seedance 2.6，视频模型卷到让 AI 流泪",
       "summary": "最终这个时代关于视频创作的终极命题，或许又会回到它最初的几个问题上。",
       "url": "https://www.geekpark.net/news/375708",
@@ -62,7 +96,7 @@
         "视频生成模型",
         "AI 导演"
       ],
-      "priority": 95,
+      "priority": 89,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -79,7 +113,7 @@
         "知识备份仓库",
         "数字资源"
       ],
-      "priority": 95,
+      "priority": 89,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -96,7 +130,52 @@
         "大模型公司",
         "国产算力"
       ],
-      "priority": 95,
+      "priority": 89,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月21日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261221",
+      "published_at": "2026-12-21 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 78,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月20日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261220",
+      "published_at": "2026-12-20 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 72,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月19日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261219",
+      "published_at": "2026-12-19 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -113,7 +192,7 @@
         "iQOO Pad Pro 8.8\"",
         "数码爱好者"
       ],
-      "priority": 70,
+      "priority": 64,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -130,7 +209,7 @@
         "影眸 Hyper3D",
         "Production-Ready"
       ],
-      "priority": 77,
+      "priority": 71,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -147,7 +226,7 @@
         "动画生成",
         "视频模型"
       ],
-      "priority": 69,
+      "priority": 63,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -164,7 +243,7 @@
         "AI视频生成",
         "视频大模型"
       ],
-      "priority": 68,
+      "priority": 62,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -179,7 +258,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 66,
+      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -196,41 +275,7 @@
         "AI Coding",
         "TRAE"
       ],
-      "priority": 72,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "从分发流量到组织智能，字节跳动的下一次进化",
-      "summary": "火山引擎，正在成为字节跳动对未来自身核心价值的那个「新设计」。",
-      "url": "https://www.geekpark.net/news/375530",
-      "published_at": "2026-12-17 15:52:11",
-      "tags": [
-        "火山引擎",
-        "模型矩阵",
-        "AI 全球化"
-      ],
-      "priority": 63,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "从 45 秒到 4K，阿里云看到了 AI 影视的下一个机会",
-      "summary": "影像制作的成本曲线，正在被 AI 重写。当一支 4K 商业片的花费压进千元，精品化不再取决于预算，而取决于创作者的想象力。",
-      "url": "https://www.geekpark.net/news/375527",
-      "published_at": "2026-12-17 15:36:36",
-      "tags": [
-        "AI 影视",
-        "HappyWan",
-        "AI 生产工具"
-      ],
-      "priority": 71,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -245,7 +290,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 60,
+      "priority": 54,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -260,7 +305,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 54,
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -362,21 +407,6 @@
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261209",
       "published_at": "2026-12-09 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月8日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261208",
-      "published_at": "2026-12-08 10:00:00",
       "tags": [
         "知识库精选"
       ],
