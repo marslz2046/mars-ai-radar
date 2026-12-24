@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22 16:50:05",
-  "generated_rfc2822": "Tue, 22 Dec 2026 16:50:05 +0800",
+  "generated_at": "2026-12-24 16:47:43",
+  "generated_rfc2822": "Thu, 24 Dec 2026 16:47:43 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -9,7 +9,7 @@
       "cadence": "公开页面",
       "status": "ok",
       "last_accessible": "2026-12-22",
-      "home_url": "https://www.geekpark.net/news/375768"
+      "home_url": "https://www.geekpark.net/news/375789"
     },
     {
       "id": "xiaohu",
@@ -26,8 +26,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-21",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261221"
+      "last_accessible": "2026-12-23",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261223"
     },
     {
       "id": "huangshu",
@@ -50,6 +50,38 @@
   ],
   "items": [
     {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月23日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261223",
+      "published_at": "2026-12-23 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 78,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "我们试了拓竹版「扫一扫」，比想象中好玩",
+      "summary": "动辄几十万的工业黑科技，被拓竹做成了傻瓜式「实物复印机」。",
+      "url": "https://www.geekpark.net/news/375789",
+      "published_at": "2026-12-22 17:58:02",
+      "tags": [
+        "拓竹",
+        "拓竹 H3C",
+        "拓竹科技"
+      ],
+      "priority": 76,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
@@ -62,7 +94,7 @@
         "动画制作",
         "IP 复利"
       ],
-      "priority": 95,
+      "priority": 83,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -79,7 +111,7 @@
         "长视频生成",
         "HappyWan"
       ],
-      "priority": 95,
+      "priority": 83,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -96,7 +128,7 @@
         "视频生成模型",
         "AI 导演"
       ],
-      "priority": 89,
+      "priority": 77,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -113,7 +145,7 @@
         "知识备份仓库",
         "数字资源"
       ],
-      "priority": 89,
+      "priority": 77,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -130,37 +162,7 @@
         "大模型公司",
         "国产算力"
       ],
-      "priority": 89,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月21日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261221",
-      "published_at": "2026-12-21 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 78,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月20日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261220",
-      "published_at": "2026-12-20 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 72,
+      "priority": 77,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -175,7 +177,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 66,
+      "priority": 54,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -192,7 +194,7 @@
         "iQOO Pad Pro 8.8\"",
         "数码爱好者"
       ],
-      "priority": 64,
+      "priority": 52,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -209,7 +211,7 @@
         "影眸 Hyper3D",
         "Production-Ready"
       ],
-      "priority": 71,
+      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -226,7 +228,7 @@
         "动画生成",
         "视频模型"
       ],
-      "priority": 63,
+      "priority": 52,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -243,7 +245,7 @@
         "AI视频生成",
         "视频大模型"
       ],
-      "priority": 62,
+      "priority": 52,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -258,39 +260,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "Vibe Coding 产能过剩后，我们究竟需要怎样的企业级 AI 落地？",
-      "summary": "2026 年的企业 AI 协作，正困在 140 年前的发电机悖论中。",
-      "url": "https://www.geekpark.net/news/375586",
-      "published_at": "2026-12-17 17:55:40",
-      "tags": [
-        "企业级 AI 协作",
-        "AI Coding",
-        "TRAE"
-      ],
-      "priority": 66,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月17日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261217",
-      "published_at": "2026-12-17 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 54,
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -328,85 +298,10 @@
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
-      "title": "知识库精选-2026年12月14日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261214",
-      "published_at": "2026-12-14 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月13日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261213",
-      "published_at": "2026-12-13 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
       "title": "知识库精选-2026年12月12日 · 通往 AGI 之路",
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261212",
       "published_at": "2026-12-12 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月11日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261211",
-      "published_at": "2026-12-11 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月10日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261210",
-      "published_at": "2026-12-10 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月9日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261209",
-      "published_at": "2026-12-09 10:00:00",
       "tags": [
         "知识库精选"
       ],
