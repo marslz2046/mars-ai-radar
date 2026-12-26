@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24 16:47:43",
-  "generated_rfc2822": "Thu, 24 Dec 2026 16:47:43 +0800",
+  "generated_at": "2026-12-26 16:36:44",
+  "generated_rfc2822": "Sat, 26 Dec 2026 16:36:44 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-22",
-      "home_url": "https://www.geekpark.net/news/375789"
+      "last_accessible": "2026-12-25",
+      "home_url": "https://www.geekpark.net/news/375949"
     },
     {
       "id": "xiaohu",
@@ -26,8 +26,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-23",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261223"
+      "last_accessible": "2026-12-24",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261224"
     },
     {
       "id": "huangshu",
@@ -50,6 +50,54 @@
   ],
   "items": [
     {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "技术普惠如何接住老年人？拼多多重估平台服务",
+      "summary": "过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。",
+      "url": "https://www.geekpark.net/news/375949",
+      "published_at": "2026-12-25 17:35:01",
+      "tags": [
+        "拼多多",
+        "拼多多客服",
+        "人工客服"
+      ],
+      "priority": 82,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "有赞白鸦：智能组织不是买工具，是强势 CEO 的一号位工程",
+      "summary": "未来不再是拿 AI 工具让个人提效，而是 AI 如何让组织提效，而智能组织最大的障碍，是科层制、流水线和 KPI。",
+      "url": "https://www.geekpark.net/news/375911",
+      "published_at": "2026-12-24 20:14:07",
+      "tags": [
+        "有赞",
+        "智能组织"
+      ],
+      "priority": 76,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月24日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261224",
+      "published_at": "2026-12-24 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 72,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
@@ -60,7 +108,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 78,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -77,7 +125,7 @@
         "拓竹 H3C",
         "拓竹科技"
       ],
-      "priority": 76,
+      "priority": 64,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -94,7 +142,7 @@
         "动画制作",
         "IP 复利"
       ],
-      "priority": 83,
+      "priority": 71,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -111,7 +159,22 @@
         "长视频生成",
         "HappyWan"
       ],
-      "priority": 83,
+      "priority": 71,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月22日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261222",
+      "published_at": "2026-12-22 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -128,7 +191,7 @@
         "视频生成模型",
         "AI 导演"
       ],
-      "priority": 77,
+      "priority": 65,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -145,7 +208,7 @@
         "知识备份仓库",
         "数字资源"
       ],
-      "priority": 77,
+      "priority": 65,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -162,7 +225,37 @@
         "大模型公司",
         "国产算力"
       ],
-      "priority": 77,
+      "priority": 65,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月21日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261221",
+      "published_at": "2026-12-21 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 54,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月20日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261220",
+      "published_at": "2026-12-20 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -177,7 +270,7 @@
       "tags": [
         "知识库精选"
       ],
-      "priority": 54,
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -216,40 +309,6 @@
       "backfill": false
     },
     {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "动画 SOTA、双榜登顶，可灵先交卷了",
-      "summary": "AI 视频年终大考：行业竞争从「能不能生成」推到了「能不能讲好」。",
-      "url": "https://www.geekpark.net/news/375623",
-      "published_at": "2026-12-18 13:59:23",
-      "tags": [
-        "AI 视频",
-        "动画生成",
-        "视频模型"
-      ],
-      "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "AA 双榜第一，成本降七成：PixVerse V7 摸到了视频工业化门槛",
-      "summary": "打破高级、稳定、便宜的不可能三角，爱诗科技做对了什么？",
-      "url": "https://www.geekpark.net/news/375616",
-      "published_at": "2026-12-18 11:49:00",
-      "tags": [
-        "AI 视频",
-        "AI视频生成",
-        "视频大模型"
-      ],
-      "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
@@ -257,6 +316,21 @@
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261218",
       "published_at": "2026-12-18 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月17日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261217",
+      "published_at": "2026-12-17 10:00:00",
       "tags": [
         "知识库精选"
       ],
@@ -298,10 +372,25 @@
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
-      "title": "知识库精选-2026年12月12日 · 通往 AGI 之路",
+      "title": "知识库精选-2026年12月14日 · 通往 AGI 之路",
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261212",
-      "published_at": "2026-12-12 10:00:00",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261214",
+      "published_at": "2026-12-14 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 50,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月13日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261213",
+      "published_at": "2026-12-13 10:00:00",
       "tags": [
         "知识库精选"
       ],
