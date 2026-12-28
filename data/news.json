@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27 16:46:25",
-  "generated_rfc2822": "Sun, 27 Dec 2026 16:46:25 +0800",
+  "generated_at": "2026-12-28 17:45:25",
+  "generated_rfc2822": "Mon, 28 Dec 2026 17:45:25 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-25",
-      "home_url": "https://www.geekpark.net/news/375949"
+      "last_accessible": "2026-12-28",
+      "home_url": "https://www.geekpark.net/news/376029"
     },
     {
       "id": "xiaohu",
@@ -26,8 +26,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-25",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261225"
+      "last_accessible": "2026-12-27",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261227"
     },
     {
       "id": "huangshu",
@@ -53,16 +53,67 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？",
+      "summary": "大模型的编程能力，正在进入专业视频制作领域。",
+      "url": "https://www.geekpark.net/news/376029",
+      "published_at": "2026-12-28 16:08:10",
+      "tags": [
+        "AI 剪辑工作台",
+        "AI 视频创作",
+        "技术门槛"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "吴晓波台上多了个 88 厘米的「分身」，这个个人机器人已量产一万台",
+      "summary": "2026 年底，消费级具身智能机器人开始从展台往客厅搬了。",
+      "url": "https://www.geekpark.net/news/376028",
+      "published_at": "2026-12-28 14:51:56",
+      "tags": [
+        "个人机器人",
+        "具身智能",
+        "大模型"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "这 101 款 AI 硬件，为什么能成为年度风向标",
+      "summary": "AI 硬件，正在告别「参数狂欢」。",
+      "url": "https://www.geekpark.net/news/376025",
+      "published_at": "2026-12-28 14:40:47",
+      "tags": [
+        "AI 硬件",
+        "产品分化",
+        "AI 办公提效"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "技术普惠如何接住老年人？拼多多重估平台服务",
       "summary": "过去，平台更擅长用产品和算法提高交易效率，客服往往被看作售后成本。拼多多此次调整提供了一个不同的观察角度。",
-      "url": "https://www.geekpark.net/news/375949",
-      "published_at": "2026-12-25 17:35:01",
+      "url": "https://www.geekpark.net/news/376020",
+      "published_at": "2026-12-28 14:16:16",
       "tags": [
-        "拼多多",
-        "拼多多客服",
-        "人工客服"
+        "技术普惠",
+        "适老化",
+        "交易效率"
       ],
-      "priority": 76,
+      "priority": 87,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -70,14 +121,14 @@
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
-      "title": "知识库精选-2026年12月25日 · 通往 AGI 之路",
+      "title": "知识库精选-2026年12月27日 · 通往 AGI 之路",
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261225",
-      "published_at": "2026-12-25 10:00:00",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261227",
+      "published_at": "2026-12-27 10:00:00",
       "tags": [
         "知识库精选"
       ],
-      "priority": 72,
+      "priority": 78,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -93,37 +144,7 @@
         "有赞",
         "智能组织"
       ],
-      "priority": 70,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月24日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261224",
-      "published_at": "2026-12-24 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 66,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月23日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261223",
-      "published_at": "2026-12-23 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 60,
+      "priority": 64,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -140,7 +161,7 @@
         "拓竹 H3C",
         "拓竹科技"
       ],
-      "priority": 58,
+      "priority": 52,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -157,7 +178,7 @@
         "动画制作",
         "IP 复利"
       ],
-      "priority": 65,
+      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -174,22 +195,7 @@
         "长视频生成",
         "HappyWan"
       ],
-      "priority": 65,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月22日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261222",
-      "published_at": "2026-12-22 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 54,
+      "priority": 60,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -211,55 +217,6 @@
       "backfill": false
     },
     {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "安娜档案馆落幕了，它曾是所有大模型的书库",
-      "summary": "安娜档案馆从诞生之初就在准备死亡，只是没想到来得这么快。",
-      "url": "https://www.geekpark.net/news/375713",
-      "published_at": "2026-12-21 14:38:44",
-      "tags": [
-        "安娜档案馆",
-        "知识备份仓库",
-        "数字资源"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "「中杯模型」，成为 AI 竞争焦点",
-      "summary": "旗舰慢下来，中杯接管了流量。",
-      "url": "https://www.geekpark.net/news/375704",
-      "published_at": "2026-12-21 14:05:47",
-      "tags": [
-        "中杯模型",
-        "大模型公司",
-        "国产算力"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月21日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261221",
-      "published_at": "2026-12-21 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
@@ -267,70 +224,6 @@
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261220",
       "published_at": "2026-12-20 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月19日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261219",
-      "published_at": "2026-12-19 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "游戏党年货首选，这台 iQOO 小平板能玩 Steam 能揣兜",
-      "summary": "让人爱不释手的小平板。",
-      "url": "https://www.geekpark.net/news/375652",
-      "published_at": "2026-12-18 17:59:07",
-      "tags": [
-        "电子年货",
-        "iQOO Pad Pro 8.8\"",
-        "数码爱好者"
-      ],
-      "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "3D 生成的下一步：从 Production-Ready 到 Agent-Ready",
-      "summary": "大模型能编排一个游戏，但游戏里的每一个精细的资产，还得靠 3D 生成。",
-      "url": "https://www.geekpark.net/news/375636",
-      "published_at": "2026-12-18 15:25:44",
-      "tags": [
-        "3D 生成",
-        "影眸 Hyper3D",
-        "Production-Ready"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月18日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261218",
-      "published_at": "2026-12-18 10:00:00",
       "tags": [
         "知识库精选"
       ],
@@ -376,21 +269,6 @@
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261215",
       "published_at": "2026-12-15 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月14日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261214",
-      "published_at": "2026-12-14 10:00:00",
       "tags": [
         "知识库精选"
       ],
