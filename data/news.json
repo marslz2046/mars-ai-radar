@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28 17:45:25",
-  "generated_rfc2822": "Mon, 28 Dec 2026 17:45:25 +0800",
+  "generated_at": "2026-12-29 17:29:17",
+  "generated_rfc2822": "Tue, 29 Dec 2026 17:29:17 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-28",
-      "home_url": "https://www.geekpark.net/news/376029"
+      "last_accessible": "2026-12-29",
+      "home_url": "https://www.geekpark.net/news/376088"
     },
     {
       "id": "xiaohu",
@@ -26,8 +26,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-27",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261227"
+      "last_accessible": "2026-12-26",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261226"
     },
     {
       "id": "huangshu",
@@ -53,6 +53,23 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "企业级 Agent 为什么正在批量死亡？",
+      "summary": "上线半年后，才能看出 Agent 的真正能力。",
+      "url": "https://www.geekpark.net/news/376088",
+      "published_at": "2026-12-29 14:12:41",
+      "tags": [
+        "企业级 Agent",
+        "Agent 技术架构",
+        "动态演进"
+      ],
+      "priority": 95,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？",
       "summary": "大模型的编程能力，正在进入专业视频制作领域。",
       "url": "https://www.geekpark.net/news/376029",
@@ -62,7 +79,7 @@
         "AI 视频创作",
         "技术门槛"
       ],
-      "priority": 95,
+      "priority": 89,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -79,7 +96,7 @@
         "具身智能",
         "大模型"
       ],
-      "priority": 95,
+      "priority": 89,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -96,7 +113,7 @@
         "产品分化",
         "AI 办公提效"
       ],
-      "priority": 95,
+      "priority": 89,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -113,7 +130,7 @@
         "适老化",
         "交易效率"
       ],
-      "priority": 87,
+      "priority": 81,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -121,14 +138,14 @@
       "source_id": "waytoagi",
       "source": "WaytoAGI",
       "type": "daily",
-      "title": "知识库精选-2026年12月27日 · 通往 AGI 之路",
+      "title": "知识库精选-2026年12月26日 · 通往 AGI 之路",
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261227",
-      "published_at": "2026-12-27 10:00:00",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261226",
+      "published_at": "2026-12-26 10:00:00",
       "tags": [
         "知识库精选"
       ],
-      "priority": 78,
+      "priority": 66,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -144,7 +161,22 @@
         "有赞",
         "智能组织"
       ],
-      "priority": 64,
+      "priority": 58,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月24日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261224",
+      "published_at": "2026-12-24 10:00:00",
+      "tags": [
+        "知识库精选"
+      ],
+      "priority": 54,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -200,19 +232,17 @@
       "backfill": false
     },
     {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "LibTV 首发 Seedance 2.6，视频模型卷到让 AI 流泪",
-      "summary": "最终这个时代关于视频创作的终极命题，或许又会回到它最初的几个问题上。",
-      "url": "https://www.geekpark.net/news/375708",
-      "published_at": "2026-12-21 15:01:46",
+      "source_id": "waytoagi",
+      "source": "WaytoAGI",
+      "type": "daily",
+      "title": "知识库精选-2026年12月22日 · 通往 AGI 之路",
+      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
+      "url": "https://www.waytoagi.com/zh/blog/news-20261222",
+      "published_at": "2026-12-22 10:00:00",
       "tags": [
-        "AI 视频创作",
-        "视频生成模型",
-        "AI 导演"
+        "知识库精选"
       ],
-      "priority": 60,
+      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -224,51 +254,6 @@
       "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
       "url": "https://www.waytoagi.com/zh/blog/news-20261220",
       "published_at": "2026-12-20 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月17日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261217",
-      "published_at": "2026-12-17 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月16日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261216",
-      "published_at": "2026-12-16 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月15日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261215",
-      "published_at": "2026-12-15 10:00:00",
       "tags": [
         "知识库精选"
       ],
