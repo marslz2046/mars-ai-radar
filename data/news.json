@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29 17:29:17",
-  "generated_rfc2822": "Tue, 29 Dec 2026 17:29:17 +0800",
+  "generated_at": "2026-12-30 17:17:08",
+  "generated_rfc2822": "Wed, 30 Dec 2026 17:17:08 +0800",
   "sources": [
     {
       "id": "geekpark",
@@ -8,8 +8,8 @@
       "mode": "AI 栏目",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-29",
-      "home_url": "https://www.geekpark.net/news/376088"
+      "last_accessible": "2026-12-30",
+      "home_url": "https://www.geekpark.net/news/376141"
     },
     {
       "id": "xiaohu",
@@ -25,9 +25,9 @@
       "name": "WaytoAGI",
       "mode": "知识库精选页",
       "cadence": "公开页面",
-      "status": "ok",
-      "last_accessible": "2026-12-26",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261226"
+      "status": "warn",
+      "last_accessible": null,
+      "home_url": null
     },
     {
       "id": "huangshu",
@@ -53,6 +53,57 @@
       "source_id": "geekpark",
       "source": "极客公园",
       "type": "media",
+      "title": "OpenAI 最强模型 GPT-Ada：能造芯片、重写内核，不向公众开放",
+      "summary": "前沿能力正通过邀请制，向少数企业集中。",
+      "url": "https://www.geekpark.net/news/376141",
+      "published_at": "2026-12-30 11:24:28",
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "Anthropic"
+      ],
+      "priority": 94,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "实测Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口",
+      "summary": "Pro 负责编排，Flash 负责干活。",
+      "url": "https://www.geekpark.net/news/376140",
+      "published_at": "2026-12-30 11:22:05",
+      "tags": [
+        "kimi",
+        "flash模型",
+        "大模型"
+      ],
+      "priority": 94,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
+      "title": "法律 AI：面壁智法为自己挑选的一场极限考试",
+      "summary": "法律 AI，除了要结果正确，也要保证过程正确。",
+      "url": "https://www.geekpark.net/news/376116",
+      "published_at": "2026-12-29 21:40:14",
+      "tags": [
+        "法律 AI",
+        "法律行业",
+        "AI 生态"
+      ],
+      "priority": 91,
+      "ai_relevance": "strong",
+      "backfill": false
+    },
+    {
+      "source_id": "geekpark",
+      "source": "极客公园",
+      "type": "media",
       "title": "企业级 Agent 为什么正在批量死亡？",
       "summary": "上线半年后，才能看出 Agent 的真正能力。",
       "url": "https://www.geekpark.net/news/376088",
@@ -62,7 +113,7 @@
         "Agent 技术架构",
         "动态演进"
       ],
-      "priority": 95,
+      "priority": 89,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -79,7 +130,7 @@
         "AI 视频创作",
         "技术门槛"
       ],
-      "priority": 89,
+      "priority": 83,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -96,7 +147,7 @@
         "具身智能",
         "大模型"
       ],
-      "priority": 89,
+      "priority": 83,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -113,7 +164,7 @@
         "产品分化",
         "AI 办公提效"
       ],
-      "priority": 89,
+      "priority": 83,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -130,22 +181,7 @@
         "适老化",
         "交易效率"
       ],
-      "priority": 81,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月26日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261226",
-      "published_at": "2026-12-26 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 66,
+      "priority": 75,
       "ai_relevance": "strong",
       "backfill": false
     },
@@ -161,103 +197,7 @@
         "有赞",
         "智能组织"
       ],
-      "priority": 58,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月24日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261224",
-      "published_at": "2026-12-24 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 54,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "我们试了拓竹版「扫一扫」，比想象中好玩",
-      "summary": "动辄几十万的工业黑科技，被拓竹做成了傻瓜式「实物复印机」。",
-      "url": "https://www.geekpark.net/news/375789",
-      "published_at": "2026-12-22 17:58:02",
-      "tags": [
-        "拓竹",
-        "拓竹 H3C",
-        "拓竹科技"
-      ],
       "priority": 52,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "AI 动画走到新拐点，OiiOii 和可灵想寻找 AI 时代的神笔马良",
-      "summary": "AI 动画创作或许是当下所有人的机会。而一部参赛短片，或许就是一个原创动画 IP 的起点。",
-      "url": "https://www.geekpark.net/news/375768",
-      "published_at": "2026-12-22 14:22:44",
-      "tags": [
-        "AI 动画",
-        "动画制作",
-        "IP 复利"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "geekpark",
-      "source": "极客公园",
-      "type": "media",
-      "title": "实测 HappyWan：稳定，比惊艳更值钱｜AI 上新",
-      "summary": "主场可能不是短剧。",
-      "url": "https://www.geekpark.net/news/375765",
-      "published_at": "2026-12-22 14:12:43",
-      "tags": [
-        "AI 短剧",
-        "长视频生成",
-        "HappyWan"
-      ],
-      "priority": 60,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月22日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261222",
-      "published_at": "2026-12-22 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
-      "ai_relevance": "strong",
-      "backfill": false
-    },
-    {
-      "source_id": "waytoagi",
-      "source": "WaytoAGI",
-      "type": "daily",
-      "title": "知识库精选-2026年12月20日 · 通往 AGI 之路",
-      "summary": "WaytoAGI 公开知识库精选页。若近期日期路由异常，该来源会在源状态中显示。",
-      "url": "https://www.waytoagi.com/zh/blog/news-20261220",
-      "published_at": "2026-12-20 10:00:00",
-      "tags": [
-        "知识库精选"
-      ],
-      "priority": 50,
       "ai_relevance": "strong",
       "backfill": false
     },
