@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 17:21:12",
+  "generated_at": "2027-01-01 17:43:06",
   "ok": true,
   "failed_sites": {},
   "source_counts": {
@@ -32,8 +32,8 @@
       "mode": "知识库精选页",
       "cadence": "公开页面",
       "status": "ok",
-      "last_accessible": "2026-12-30",
-      "home_url": "https://www.waytoagi.com/zh/blog/news-20261230"
+      "last_accessible": "2026-12-31",
+      "home_url": "https://www.waytoagi.com/zh/blog/news-20261231"
     },
     {
       "id": "huangshu",
